@@ -1,0 +1,7 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {"api/stock.js": {"maxDuration": 15}},
+  "rewrites": [{"source": "/api/stock", "destination": "/api/stock.js"}]
+}
